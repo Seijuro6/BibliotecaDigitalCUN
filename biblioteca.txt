@@ -1,0 +1,6 @@
+LIBRO;Cien años de soledad;Gabriel García Márquez;1967;978-84-376-0494-7;496;true
+REVISTA;National Geographic;Varios;2023;5;Mayo;true
+LIBRO;El coronel no tiene quien le escriba;Gabriel Garcia Marquez;1961;978-84-376-0495-4;140;true
+REVISTA;Semana;Varios;2024;125;Marzo;true
+LIBRO;Cien años de soledad;Gabriel García Márquez;1967;978-84-376-0494-7;496;true
+REVISTA;National Geographic;Varios;2023;5;Mayo;true
